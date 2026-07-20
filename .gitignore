@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Flask
+instance/
+.webassets-cache
+
+# Uploaded datasets (runtime data, not source)
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Environment / secrets
+.env
+.flaskenv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp

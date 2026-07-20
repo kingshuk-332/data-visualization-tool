@@ -1,0 +1,10 @@
+Flask
+Flask-WTF
+pandas
+matplotlib
+seaborn
+plotly
+Werkzeug
+openpyxl
+scikit-learn
+numpy
