@@ -1,5 +1,4 @@
-# DATA.VIZ
-
+# NeonViz
 A lightweight Flask web app for uploading a dataset and generating interactive or static charts in the browser, with optional machine-learning overlays (regression trendline, best-point detection, cluster centers).
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
